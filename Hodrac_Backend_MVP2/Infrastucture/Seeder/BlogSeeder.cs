@@ -15,7 +15,7 @@ namespace Hodrac_Backend_MVP2.Infrastucture.Seeder
     ///
     /// Run after the content it links to: destinations (DestinationsSeeder, AfricaPocSeeder,
     /// CalabarSeeder), the trip wishlists (Calabar, Ghana, Benin Republic, Zanzibar, Rwanda &amp; Qatar, Mombasa, Diani)
-    /// and EventsSeeder. Places, tags, destinations and wishlists are resolved by exact name and events
+    /// LagosDettyDecemberSeeder and EventsSeeder. Places, tags, destinations and wishlists are resolved by exact name and events
     /// by slug at seed time; anything missing is skipped with a warning and the post is still created.
     /// After seeding, every embed marker in the bodies is resolved with <see cref="BlogQueries.ResolveEmbedsAsync"/>
     /// and any that don't resolve are logged.
@@ -1291,6 +1291,104 @@ namespace Hodrac_Backend_MVP2.Infrastucture.Seeder
                     Wherever you stay, check the tide. At high tide some stretches of beach, including the one in front of Swahili Beach Resort, get narrow, and at low tide the reef flats are exposed, so pack reef shoes for the sea urchins. Seaweed can wash up during the south-east monsoon, roughly May to September, and the amount changes from week to week, so read recent reviews if you're travelling then. December to March has the calmest sea. December and Easter are the busiest and most expensive weeks, so book early.
 
                     For the day-by-day plan, see our 48 Hours in Diani Beach trip. If you're adding Mombasa, our posts Trip to Mombasa, Kenya: What to See, Eat and Do and How Much to Budget for a Trip to Mombasa from Nigeria cover the city.
+                    """),
+
+            // Lagos Detty December stays. Facts from LagosDettyDecemberSeeder (research 1 December 2026):
+            // ekohotels.com and okaynews.com (Eko rates, June 2025); marriott.com (Four Points); shoregatehotels.com;
+            // trip.com/Expedia (Misan); travelocity.com (Lufasi Lodges); threads.com (Yankee by Lustro, March 2026);
+            // lobsterbeachresort.com; nairametrics.com 2026-05-23 (Jara, Ilashe beach houses); popbeachclub.com;
+            // hyatt.com and hospitalitynet.org (Hyatt Regency Lagos Ikeja not yet open).
+            new(
+                Slug: "where-to-stay-in-lagos-for-detty-december",
+                Title: "Where to Stay in Lagos for Detty December 2026",
+                Excerpt: "Where to stay in Lagos for Detty December 2026, by area and budget: Eko Hotels & Suites next to the Flytime shows, Four Points in Oniru, Misan Hotel in Lekki, Shoregate in Ikeja, a studio in Yaba, glamping off the Lekki-Epe Expressway, and beach stays at Museyo, Tarkwa Bay and Ilashe, with the prices we found.",
+                MetaTitle: "Where to Stay in Lagos for Detty December 2026",
+                MetaDescription: "Hotels, beach resorts and budget stays in Lagos for Detty December 2026, by area and price, from Eko Hotels by the Flytime shows to a studio in Yaba.",
+                CityName: "Lagos",
+                CountryName: "Nigeria",
+                TagKeys: new[] { "premium", "budget_friendly", "beach", "relaxing", "couple_friendly" },
+                DestinationNames: new[]
+                {
+                    "Eko Hotels & Suites", "Four Points by Sheraton Lagos", "Misan Hotel Lekki", "Shoregate Hotels",
+                    "Yankee by Lustro", "Lufasi Lodges", "Lobster Beach Resort", "Jara Beach Resort", "Pop Beach Club", "Ilashe Beach",
+                },
+                WishlistNames: new[]
+                {
+                    "Detty December Lagos: Festival Week, 20-26 December", "Detty December on a Budget: 3 Days in Lagos",
+                    "First Time in Lagos for Detty December: 4 Days", "Couples' Detty December in Lagos: 3 Days",
+                    "Luxury Detty December in Lagos: 4 Days", "Christmas to New Year in Lagos: 9 Days",
+                },
+                EventSlugs: new[] { "flytime-fest-2026", "detty-december-fest-2026" },
+                Body: """
+                    Where you sleep in Lagos over Detty December decides how much of your trip you spend in traffic. The concerts are spread across Victoria Island, Lagos Island, Lekki and Ikeja, the beaches are in Lekki, out east at Ibeju-Lekki or across the water at Tarkwa Bay and Ilashe, and from about 18 December to early January the roads are at their worst. Ride-hailing fares can be two or three times the usual price late at night, and Uber stopped operating in Nigeria in September 2026, so you'll be using Bolt, inDrive or LagRide. The prices below are what we found on 1 December 2026. Many hotels don't publish December rates, so treat every figure as a starting point and get a quote in writing.
+
+                    ## Next to the concerts: Eko Hotels & Suites
+
+                    Flytime holds all six of its December nights at the Eko Convention Centre, inside Eko Hotels & Suites on Adetokunbo Ademola Street in Victoria Island: House of R&B with Brandy on 20 December, Rhythm Unplugged on 21 December, Flytime Fest from 22 to 24 December and the new Flytime Circle on Christmas Day. If those are the shows you're coming for, staying here means walking back to your room while everyone else waits for a ride.
+
+                    Eko is a complex of several buildings. In June 2025 an Eko Garden Classic room was ₦310,000 a night with breakfast and the service charge, Eko Suites started at ₦430,000, and Eko Signature suites ran from ₦635,000 to ₦1.25 million. December costs more, and the festive dates book up early. The hotel also runs the Hakuna Matata inflatable theme park at Eko Atlantic.
+
+                    {{destination:eko-hotels-and-suites}}
+
+                    ## Between Victoria Island and Lekki: Four Points by Sheraton
+
+                    Four Points by Sheraton Lagos is a 235-room Marriott hotel in the Oniru Chieftaincy Estate, between Victoria Island and Lekki Phase 1, so both the Victoria Island clubs and the Elegushi beach clubs are a short ride away outside rush hour. Cilantro Signature, an Indian restaurant, is inside, and self-parking is free. We couldn't find a published December rate, so check marriott.com; our wishlists assume roughly US$150 to US$250 a night for a room.
+
+                    {{destination:four-points-by-sheraton-lagos}}
+
+                    ## Lekki Phase 1 on a mid-range budget: Misan Hotel
+
+                    Misan Hotel is a three-star hotel with 24 rooms and a pool on Grace Anjous Drive in Lekki Phase 1. Breakfast and secure parking are free, rooms have kitchenettes, and booking sites showed an average of about US$155 a night. The Brunch Bar is on the same street, and the beach clubs at Elegushi are close. There's no official website and booking sites show two separate Misan listings, so check the address before you pay.
+
+                    {{destination:misan-hotel-lekki}}
+
+                    ## The mainland: Shoregate Hotels and Yankee by Lustro
+
+                    If your plans are mostly on the mainland, or you have an early flight, Ikeja makes sense. Shoregate Hotels is a four-star hotel with 76 rooms on Joel Ogunnaike Street in GRA Ikeja, a few minutes from the airports, with a pool, a rooftop and free breakfast. It doesn't publish rates, so ask reservations for a December quote. Ikeja GRA has its own restaurants, including Ikökö, Wakame at the Marriott and Fiora Garden, so you won't have to cross to the Island every night.
+
+                    {{destination:shoregate-hotels}}
+
+                    The cheapest stay we found is Yankee by Lustro, a short-stay studio in Onike, Yaba, which cost ₦60,000 to ₦100,000 a night in March 2026. You book it by Instagram DM or WhatsApp, so get a written confirmation before you pay. Yaba is cheaper and has its own food and nightlife, such as Mila Kitchen and BFF Lagos, but a ride to an Island concert or beach can take a long time in December. It suits people on a tight budget who don't mind the travel.
+
+                    {{destination:yankee-by-lustro}}
+
+                    ## Glamping on the way to the beaches: Lufasi Lodges
+
+                    Lufasi Lodges has six air-conditioned dome tents off the Lekki-Epe Expressway, next to Lufasi Nature Park, a 20-hectare forest park. A booking site showed rates from about US$202 a night for two in October 2026, with breakfast. It's on the road out to the Ibeju-Lekki beaches, so it works as one quiet night between the city and a beach day. The park's own website doesn't mention the lodges, so confirm the facilities when you book.
+
+                    {{destination:lufasi-lodges}}
+
+                    ## By the sea at Museyo: Lobster Beach Resort and Jara Beach Resort
+
+                    About an hour's drive east of Lekki Phase 1, two beach resorts sit side by side at Museyo in Ibeju-Lekki. Lobster Beach Resort has beachfront lofts, listed on its website at ₦350,000 a night for a couple, with a restaurant, a spa and activities such as horse riding and wine tasting. It's the one we'd pick for a couple's last night.
+
+                    {{destination:lobster-beach-resort}}
+
+                    Jara Beach Resort is all-inclusive, with 20 rooms, two pools and armed guards around the clock. Nairametrics reported room prices from ₦150,000 to ₦225,000 per adult per night in May 2026, plus 7.5% VAT and 5% consumption tax, and it also sells day passes for ₦40,000 to ₦70,000. Book only through its booking site or email, because the resort says it doesn't confirm bookings over WhatsApp or DMs.
+
+                    {{destination:jara-beach-resort}}
+
+                    ## Across the water: Pop Beach Club and the Ilashe beach houses
+
+                    Pop Beach Club has rooms and bungalows at Tarkwa Bay and on Ilashe from ₦100,000 a night, and a standard room or bungalow was ₦150,000. You can only get there by boat, and boats don't run late, so plan to arrive before dark and agree the boat price both ways in advance.
+
+                    {{destination:pop-beach-club}}
+
+                    Groups with a bigger budget rent whole beach houses on Ilashe. In 2025 and 2026, La Manga charged about ₦150,000 per person for a group day, Havara started at ₦1.63 million for a night, and Sencillo charged ₦2.5 million or more with boats included, though it hadn't set its rates for 15 December to 7 January when we checked. Elsewhere boats usually cost extra, and a private charter was ₦600,000 to ₦950,000 per boat in 2026.
+
+                    {{destination:ilashe-beach}}
+
+                    ## Two names that aren't open
+
+                    You may see a Grand Hyatt in Lagos mentioned online. We couldn't find one. Hyatt's Lagos hotel is the Hyatt Regency Lagos Ikeja, which was still listed as preparing to open when we checked. Koko Beach on Ilashe is a planned Hilton resort that we found no sign of opening yet.
+
+                    ## How to choose
+
+                    Pick your base from the dates and venues of the nights you care most about. For Flytime, stay at Eko. For Detty December Fest at Ilubirin, the J. Randle Centre or the Victoria Island clubs, Eko or Four Points keep the trips short. For the Elegushi beach clubs and the Lekki brunch spots, Misan Hotel is the better-value base. On a tight budget, Yankee by Lustro in Yaba is the cheapest, as long as you budget for the rides. For a night by the sea, choose Lobster or Jara at Museyo, or Pop Beach Club by boat.
+
+                    Whatever you book, the Lagos State Consumer Protection Agency's November 2026 warning applies: book hotels through their official websites or verified phone numbers, don't pay the full amount into a personal account, and keep a written confirmation.
+
+                    Our Detty December wishlists use these stays at each price level, from Detty December on a Budget: 3 Days in Lagos to the Festival Week at Eko and the Luxury Detty December plan.
                     """),
         };
     }

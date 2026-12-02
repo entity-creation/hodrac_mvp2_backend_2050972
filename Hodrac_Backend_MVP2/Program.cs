@@ -30,7 +30,7 @@ using System.Threading.RateLimiting;
 // configuration: the command-line provider would otherwise treat a bare flag as a
 // key and swallow the next argument (such as a --ConnectionStrings override) as its value.
 var commandFlags = new[] { "--seed-poc", "--seed-solohouse", "--remove-solohouse", "--seed-bali", "--seed-calabar", "--seed-kenya-north", "--seed-destinations", "--seed-events",
-    "--seed-ghana", "--seed-benin-republic", "--seed-zanzibar", "--seed-rwanda-qatar", "--seed-mombasa", "--seed-diani", "--seed-blog",
+    "--seed-ghana", "--seed-benin-republic", "--seed-zanzibar", "--seed-rwanda-qatar", "--seed-mombasa", "--seed-diani", "--seed-lagos-detty", "--seed-blog",
     "--rewrite-image-host", "--apply" };
 // Command options that take a value (`--from <url>`): both the flag and its value are stripped.
 var commandValueFlags = new[] { "--from", "--to" };
@@ -542,7 +542,7 @@ if (args.Contains("--seed-kenya-north"))
 }
 
 // ─── One-off seeding: country trip wishlists ──────────────────────────────────
-// `dotnet run -- --seed-ghana | --seed-benin-republic | --seed-zanzibar | --seed-rwanda-qatar | --seed-mombasa | --seed-diani`
+// `dotnet run -- --seed-ghana | --seed-benin-republic | --seed-zanzibar | --seed-rwanda-qatar | --seed-mombasa | --seed-diani | --seed-lagos-detty`
 // Same steps as the Kenya seed: vector extension, pending migrations, idempotent seed, exit.
 var tripSeeders = new (string Flag, string Label, Func<HodracDbContext, Task> Seed, IReadOnlyList<string> Images)[]
 {
@@ -558,6 +558,8 @@ var tripSeeders = new (string Flag, string Label, Func<HodracDbContext, Task> Se
         Hodrac_Backend_MVP2.Infrastucture.Seeder.MombasaSeeder.ExpectedImageFiles),
     ("--seed-diani", "Diani", db => Hodrac_Backend_MVP2.Infrastucture.Seeder.DianiSeeder.SeedAsync(db, logger: app.Logger),
         Hodrac_Backend_MVP2.Infrastucture.Seeder.DianiSeeder.ExpectedImageFiles),
+    ("--seed-lagos-detty", "Lagos Detty December", db => Hodrac_Backend_MVP2.Infrastucture.Seeder.LagosDettyDecemberSeeder.SeedAsync(db, logger: app.Logger),
+        Hodrac_Backend_MVP2.Infrastucture.Seeder.LagosDettyDecemberSeeder.ExpectedImageFiles),
 };
 var tripSeeder = tripSeeders.FirstOrDefault(s => args.Contains(s.Flag));
 if (tripSeeder.Flag is not null)
